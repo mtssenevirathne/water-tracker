@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaTrack - Water Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <header>
+      <div class="logo">💧 AquaTrack</div>
+      <p>Your daily hydration companion</p>
+    </header>
+
+    <section class="goal-card">
+      <h2>Daily Water Goal</h2>
+      <div class="goal-input">
+        <input type="number" id="goal" value="2000" min="1">
+        <span>ml</span>
+        <button id="save-goal">Save</button>
+      </div>
+    </section>
+
+    <section class="progress-card">
+      <h2>Today's Progress</h2>
+
+      <div class="water-circle" id="water-circle">
+        <div class="circle-content">
+          <strong id="consumed">0</strong>
+          <span>ml consumed</span>
+        </div>
+      </div>
+
+      <h3 id="percentage">0% completed</h3>
+      <p id="remaining">2000 ml remaining</p>
+    </section>
+
+    <section class="add-water">
+      <h2>Add Water Intake</h2>
+
+      <div class="water-buttons">
+        <button data-amount="100">+100 ml</button>
+        <button data-amount="250">+250 ml</button>
+        <button data-amount="500">+500 ml</button>
+      </div>
+
+      <div class="custom-input">
+        <input
+          type="number"
+          id="custom-amount"
+          placeholder="Enter amount in ml"
+          min="1"
+        >
+        <button id="add-custom">Add</button>
+      </div>
+    </section>
+
+    <section class="history">
+      <div class="history-heading">
+        <h2>Today's History</h2>
+        <button id="reset">Reset Day</button>
+      </div>
+
+      <ul id="history-list"></ul>
+      <p id="empty-message">No water intake recorded yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

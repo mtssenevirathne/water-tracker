@@ -1,0 +1,243 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 25px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f4ff, #eaf1ff);
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  padding: 28px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(50, 130, 180, 0.12);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.logo {
+  color: #168ac5;
+  font-size: 29px;
+  font-weight: bold;
+}
+
+header p {
+  color: #999;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+section {
+  margin-bottom: 22px;
+}
+
+h2 {
+  color: #245575;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.goal-card {
+  background: #f0f9ff;
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.goal-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+input {
+  min-width: 0;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d4eaf5;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2196d2;
+}
+
+.goal-input span {
+  color: #64879a;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 15px;
+  background: #2196d2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.progress-card {
+  text-align: center;
+  padding: 22px 15px;
+  background: #f5fbff;
+  border-radius: 18px;
+}
+
+.progress-card h2 {
+  margin-bottom: 20px;
+}
+
+.water-circle {
+  width: 190px;
+  height: 190px;
+  margin: auto;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: conic-gradient(
+    #2196d2 0%,
+    #e4f1f8 0%
+  );
+  transition: background 0.4s;
+}
+
+.circle-content {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-content strong {
+  font-size: 35px;
+  color: #168ac5;
+}
+
+.circle-content span {
+  color: #8aa4b2;
+  font-size: 12px;
+}
+
+.progress-card h3 {
+  color: #168ac5;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.progress-card > p {
+  color: #829ba8;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.water-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.water-buttons button {
+  padding: 13px 5px;
+  font-size: 13px;
+}
+
+.custom-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.custom-input button {
+  flex-shrink: 0;
+}
+
+.history {
+  padding: 18px;
+  background: #f5fbff;
+  border-radius: 16px;
+}
+
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.history-heading h2 {
+  margin-bottom: 0;
+}
+
+#reset {
+  background: #fcecef;
+  color: #d45c75;
+  font-size: 12px;
+  padding: 10px;
+}
+
+#history-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+#history-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 10px;
+  color: #47738b;
+  font-size: 13px;
+}
+
+#empty-message {
+  text-align: center;
+  margin-top: 15px;
+  color: #9bb1be;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #9bb1be;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+@media (max-width: 380px) {
+  .container {
+    padding: 18px;
+  }
+
+  .water-buttons button {
+    font-size: 11px;
+  }
+}
